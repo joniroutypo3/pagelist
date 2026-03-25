@@ -165,9 +165,7 @@ $tempColumns = array(
         'exclude' => 1,
         'label' => 'Tickets link',
         'config' => [
-            'type' => 'input',
-            'eval' => 'trim',
-            'renderType' => 'inputLink',
+            'type' => 'link',
             'behaviour' => [
                 'allowLanguageSynchronization' => true,
             ],
@@ -190,9 +188,7 @@ $tempColumns = array(
         'exclude' => 1,
         'label' => 'Location Link',
         'config' => [
-            'type' => 'input',
-            'eval' => 'trim',
-            'renderType' => 'inputLink',
+            'type' => 'link',
             'behaviour' => [
                 'allowLanguageSynchronization' => true,
             ],
@@ -306,9 +302,7 @@ $tempColumns = array(
         'exclude' => 1,
         'label' => 'Shortcut to',
         'config' => [
-            'type' => 'input',
-            'eval' => 'trim',
-            'renderType' => 'inputLink',
+            'type' => 'link',
             'behaviour' => [
                 'allowLanguageSynchronization' => true,
             ],
