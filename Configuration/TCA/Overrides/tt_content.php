@@ -242,7 +242,6 @@ $tempColumns = array(
         'label'   => 'Filter target',
         'config' => [
             'type' => 'group',
-            'internal_type' => 'db',
             'allowed' => 'tt_content',
             'default' => 0,
             'size' => 1,
