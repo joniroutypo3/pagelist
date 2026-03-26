@@ -228,8 +228,8 @@ $tempColumns = array(
             ],
             'items' => [
                 [
-                    0 => '',
-                    1 => '',
+                    'label' => '',
+                    'value' => '',
                 ]
             ],
         ]
@@ -256,8 +256,8 @@ $tempColumns = array(
             ],
             'items' => [
                 [
-                    0 => '',
-                    1 => '',
+                    'label' => '',
+                    'value' => '',
                 ]
             ],
         ]
@@ -285,9 +285,9 @@ $tempColumns = array(
             ],
             'items' => [
                 [
-                    0 => '',
-                    1 => '',
-                    'invertStateDisplay' => true
+                    'label' => '',
+                    'value' => '',
+                    'invertStateDisplay' => true,
                 ]
             ],
         ]

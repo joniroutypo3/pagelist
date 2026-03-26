@@ -100,17 +100,17 @@ $tempColumns = array(
             'renderType' => 'selectSingle',
             'default' => '0',
             'items' => [
-                ['0', '0'],
-                ['1', '1'],
-                ['2', '2'],
-                ['3', '3'],
-                ['4', '4'],
-                ['5', '5'],
-                ['6', '6'],
-                ['7', '7'],
-                ['8', '8'],
-                ['9', '9'],
-                ['All sub levels', '999'],
+                ['label' => '0', 'value' => '0'],
+                ['label' => '1', 'value' => '1'],
+                ['label' => '2', 'value' => '2'],
+                ['label' => '3', 'value' => '3'],
+                ['label' => '4', 'value' => '4'],
+                ['label' => '5', 'value' => '5'],
+                ['label' => '6', 'value' => '6'],
+                ['label' => '7', 'value' => '7'],
+                ['label' => '8', 'value' => '8'],
+                ['label' => '9', 'value' => '9'],
+                ['label' => 'All sub levels', 'value' => '999'],
             ],
             'behaviour' => [
                 'allowLanguageSynchronization' => true,
@@ -138,15 +138,15 @@ $tempColumns = array(
             'renderType' => 'selectSingle',
             'default' => 'pages.sorting',
             'items' => [
-                ['Page tree', 'pages.sorting'],
-                ['Date (now → past)', 'tx_pagelist_datetime DESC'],
-                ['Date (past → now)', 'tx_pagelist_datetime ASC'],
-                ['Last updated (now → past)', 'lastUpdated DESC'],
-                ['Last updated (past → now)', 'lastUpdated ASC'],
-                ['Event start (now → future)', 'tx_pagelist_eventstart ASC'],
-                ['Event start (future → now)', 'tx_pagelist_eventstart DESC'],
-                ['Page title (a → z)', 'title ASC'],
-                ['Page title (z → a)', 'title DESC'],
+                ['label' => 'Page tree', 'value' => 'pages.sorting'],
+                ['label' => 'Date (now → past)', 'value' => 'tx_pagelist_datetime DESC'],
+                ['label' => 'Date (past → now)', 'value' => 'tx_pagelist_datetime ASC'],
+                ['label' => 'Last updated (now → past)', 'value' => 'lastUpdated DESC'],
+                ['label' => 'Last updated (past → now)', 'value' => 'lastUpdated ASC'],
+                ['label' => 'Event start (now → future)', 'value' => 'tx_pagelist_eventstart ASC'],
+                ['label' => 'Event start (future → now)', 'value' => 'tx_pagelist_eventstart DESC'],
+                ['label' => 'Page title (a → z)', 'value' => 'title ASC'],
+                ['label' => 'Page title (z → a)', 'value' => 'title DESC'],
             ],
             'default' => 'pages.sorting',
             'behaviour' => [
@@ -186,9 +186,9 @@ $tempColumns = array(
             'renderType' => 'checkboxToggle',
             'items' => [
                 [
-                    0 => '',
-                    1 => '',
-                    'invertStateDisplay' => true
+                    'label' => '',
+                    'value' => '',
+                    'invertStateDisplay' => true,
                 ]
             ],
             'behaviour' => [
@@ -214,9 +214,9 @@ $tempColumns = array(
             'renderType' => 'checkboxToggle',
             'items' => [
                 [
-                    0 => '',
-                    1 => '',
-                    'invertStateDisplay' => true
+                    'label' => '',
+                    'value' => '',
+                    'invertStateDisplay' => true,
                 ]
             ],
             'behaviour' => [
